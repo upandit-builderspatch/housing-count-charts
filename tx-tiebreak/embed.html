@@ -1,0 +1,19 @@
+<!-- TX 9% Tie-Breaker Calculator — Paste this into Webflow embed element -->
+<!-- Loads from GitHub Pages: housing-count-charts/tx-tiebreak -->
+
+<div id="tx-tiebreak"></div>
+
+<link rel="stylesheet" href="https://builderspatch.com/housing-count-charts/tx-tiebreak.css">
+
+<script async defer
+  src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places,geocoding">
+</script>
+
+<script type="module">
+  // Set API key (replace with actual key from Google Cloud Console)
+  window.TX_TIEBREAK_API_KEY = 'YOUR_API_KEY';
+
+  // Load calculator
+  import { initCalculator } from 'https://builderspatch.com/housing-count-charts/tx-tiebreak-embed.js';
+  initCalculator().catch(err => console.error('Calculator error:', err));
+</script>

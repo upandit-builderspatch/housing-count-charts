@@ -1,0 +1,6167 @@
+{
+  "source": "Texas State Library Public Libraries Directory",
+  "date": "2026-11-10",
+  "count": 880,
+  "libraries": [
+    {
+      "name": "Abilene Public Library",
+      "city": "Texas",
+      "address": "Abilene Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sergeant Fernando de la Rosa Memorial Library",
+      "city": "Texas",
+      "address": "Sergeant Fernando de la Rosa Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shackelford County Library",
+      "city": "Texas",
+      "address": "Shackelford County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Aledo Public Library",
+      "city": "Texas",
+      "address": "Aledo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alicia Salinas Public Library",
+      "city": "Texas",
+      "address": "Alicia Salinas Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Allen Public Library",
+      "city": "Texas",
+      "address": "Allen Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alpine Public Library",
+      "city": "Texas",
+      "address": "Alpine Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alvarado Public Library",
+      "city": "Texas",
+      "address": "Alvarado Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alvord Public Library",
+      "city": "Texas",
+      "address": "Alvord Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Amarillo Public Library",
+      "city": "Texas",
+      "address": "Amarillo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Chambers County Library System",
+      "city": "Texas",
+      "address": "Chambers County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Andrews County Library",
+      "city": "Texas",
+      "address": "Andrews County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brazoria County Library System",
+      "city": "Texas",
+      "address": "Brazoria County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Anson Public Library",
+      "city": "Texas",
+      "address": "Anson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ed & Hazel Richmond Public Library",
+      "city": "Texas",
+      "address": "Ed & Hazel Richmond Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Archer Public Library",
+      "city": "Texas",
+      "address": "Archer Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Arlington Public Library System",
+      "city": "Texas",
+      "address": "Arlington Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stonewall County Library",
+      "city": "Texas",
+      "address": "Stonewall County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Henderson County Clint W Murchison Memorial Library",
+      "city": "Texas",
+      "address": "Henderson County Clint W Murchison Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Atlanta Public Library",
+      "city": "Texas",
+      "address": "Atlanta Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Aubrey Area Library",
+      "city": "Texas",
+      "address": "Aubrey Area Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Austin Public Library",
+      "city": "Texas",
+      "address": "Austin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wells Branch Community Library",
+      "city": "Texas",
+      "address": "Wells Branch Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Westbank Community Library District",
+      "city": "Texas",
+      "address": "Westbank Community Library District, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Azle Memorial Library",
+      "city": "Texas",
+      "address": "Azle Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Balch Springs Library-Learning Center",
+      "city": "Texas",
+      "address": "Balch Springs Library-Learning Center, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carnegie Library of Ballinger",
+      "city": "Texas",
+      "address": "Carnegie Library of Ballinger, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bandera County Library",
+      "city": "Texas",
+      "address": "Bandera County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Teinert Memorial Public Library",
+      "city": "Texas",
+      "address": "Teinert Memorial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bastrop Public Library",
+      "city": "Texas",
+      "address": "Bastrop Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bay City Public Library",
+      "city": "Texas",
+      "address": "Bay City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sterling Municipal Library",
+      "city": "Texas",
+      "address": "Sterling Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Beaumont Public Library System",
+      "city": "Texas",
+      "address": "Beaumont Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bedford Public Library",
+      "city": "Texas",
+      "address": "Bedford Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bedias Public Library",
+      "city": "Texas",
+      "address": "Bedias Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bee Cave Public Library",
+      "city": "Texas",
+      "address": "Bee Cave Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Joe Barnhart Bee County Library",
+      "city": "Texas",
+      "address": "Joe Barnhart Bee County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bellaire City Library",
+      "city": "Texas",
+      "address": "Bellaire City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bellville Public Library",
+      "city": "Texas",
+      "address": "Bellville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lena Armstrong Public Library",
+      "city": "Texas",
+      "address": "Lena Armstrong Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Benbrook Public Library",
+      "city": "Texas",
+      "address": "Benbrook Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Burnet County Library System",
+      "city": "Texas",
+      "address": "Burnet County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Reagan County Library",
+      "city": "Texas",
+      "address": "Reagan County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Howard County Library",
+      "city": "Texas",
+      "address": "Howard County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Blanco County South Library District",
+      "city": "Texas",
+      "address": "Blanco County South Library District, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Patrick Heath Public Library",
+      "city": "Texas",
+      "address": "Patrick Heath Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bonham Public Library",
+      "city": "Texas",
+      "address": "Bonham Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hutchinson County Library",
+      "city": "Texas",
+      "address": "Hutchinson County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bowie Public Library",
+      "city": "Texas",
+      "address": "Bowie Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McCulloch County Library",
+      "city": "Texas",
+      "address": "McCulloch County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Breckenridge Library",
+      "city": "Texas",
+      "address": "Breckenridge Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nancy Carol Roberts Memorial Library",
+      "city": "Texas",
+      "address": "Nancy Carol Roberts Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bridge City Public Library",
+      "city": "Texas",
+      "address": "Bridge City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bridgeport Public Library",
+      "city": "Texas",
+      "address": "Bridgeport Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kendrick Memorial Library",
+      "city": "Texas",
+      "address": "Kendrick Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brownsville Public Library",
+      "city": "Texas",
+      "address": "Brownsville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brownwood Community Library",
+      "city": "Texas",
+      "address": "Brownwood Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bryan+College Station Public Library System",
+      "city": "Texas",
+      "address": "Bryan+College Station Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Buda Public Library",
+      "city": "Texas",
+      "address": "Buda Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bullard Community Library",
+      "city": "Texas",
+      "address": "Bullard Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mammen Family Public Library",
+      "city": "Texas",
+      "address": "Mammen Family Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Buna Public Library",
+      "city": "Texas",
+      "address": "Buna Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Burkburnett Library",
+      "city": "Texas",
+      "address": "Burkburnett Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Burleson Public Library",
+      "city": "Texas",
+      "address": "Burleson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Harrie P Woodson Memorial Library",
+      "city": "Texas",
+      "address": "Harrie P Woodson Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cameron Public Library",
+      "city": "Texas",
+      "address": "Cameron Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Camp Wood Public Library",
+      "city": "Texas",
+      "address": "Camp Wood Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hemphill County Library",
+      "city": "Texas",
+      "address": "Hemphill County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Van Zandt County Library",
+      "city": "Texas",
+      "address": "Van Zandt County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Canyon Area Library",
+      "city": "Texas",
+      "address": "Canyon Area Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tye Preston Memorial Library",
+      "city": "Texas",
+      "address": "Tye Preston Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dimmit County Public Library",
+      "city": "Texas",
+      "address": "Dimmit County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carrollton Public Library",
+      "city": "Texas",
+      "address": "Carrollton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sammy Brown Library",
+      "city": "Texas",
+      "address": "Sammy Brown Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Castroville Public Library",
+      "city": "Texas",
+      "address": "Castroville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Traphene Hickman Library",
+      "city": "Texas",
+      "address": "Traphene Hickman Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cedar Park Public Library",
+      "city": "Texas",
+      "address": "Cedar Park Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Celina Public Library",
+      "city": "Texas",
+      "address": "Celina Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fannie Brown Booth Memorial Library",
+      "city": "Texas",
+      "address": "Fannie Brown Booth Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Chandler Public Library",
+      "city": "Texas",
+      "address": "Chandler Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Charlotte Public Library",
+      "city": "Texas",
+      "address": "Charlotte Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Chico Public Library Inc",
+      "city": "Texas",
+      "address": "Chico Public Library Inc, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Childress Public Library",
+      "city": "Texas",
+      "address": "Childress Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Burton Memorial Library",
+      "city": "Texas",
+      "address": "Burton Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Red River County Public Library",
+      "city": "Texas",
+      "address": "Red River County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cleburne Public Library",
+      "city": "Texas",
+      "address": "Cleburne Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Austin Memorial Library",
+      "city": "Texas",
+      "address": "Austin Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nellie Pederson Civic Library",
+      "city": "Texas",
+      "address": "Nellie Pederson Civic Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clyde Public Library",
+      "city": "Texas",
+      "address": "Clyde Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cockrell Hill Public Library",
+      "city": "Texas",
+      "address": "Cockrell Hill Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Coldspring Area Public Library Inc",
+      "city": "Texas",
+      "address": "Coldspring Area Public Library Inc, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Coleman Public Library",
+      "city": "Texas",
+      "address": "Coleman Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Colleyville Public Library",
+      "city": "Texas",
+      "address": "Colleyville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nesbitt Memorial Library",
+      "city": "Texas",
+      "address": "Nesbitt Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Comanche Public Library",
+      "city": "Texas",
+      "address": "Comanche Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Comfort Public Library",
+      "city": "Texas",
+      "address": "Comfort Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Commerce Public Library",
+      "city": "Texas",
+      "address": "Commerce Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Montgomery County Memorial Library System",
+      "city": "Texas",
+      "address": "Montgomery County Memorial Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Converse Public Library",
+      "city": "Texas",
+      "address": "Converse Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cozby Library and Community Commons",
+      "city": "Texas",
+      "address": "Cozby Library and Community Commons, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Copperas Cove Public Library",
+      "city": "Texas",
+      "address": "Copperas Cove Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Corpus Christi Public Libraries",
+      "city": "Texas",
+      "address": "Corpus Christi Public Libraries, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mickey Reily Public Library",
+      "city": "Texas",
+      "address": "Mickey Reily Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Corsicana Public Library",
+      "city": "Texas",
+      "address": "Corsicana Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alexander Memorial Library",
+      "city": "Texas",
+      "address": "Alexander Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crandall-Combine Community Library",
+      "city": "Texas",
+      "address": "Crandall-Combine Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crane County Library",
+      "city": "Texas",
+      "address": "Crane County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "JH Wootters Crockett Public Library",
+      "city": "Texas",
+      "address": "JH Wootters Crockett Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crosby County Library",
+      "city": "Texas",
+      "address": "Crosby County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cross Plains Public Library",
+      "city": "Texas",
+      "address": "Cross Plains Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Foard County Library",
+      "city": "Texas",
+      "address": "Foard County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crowley Public Library",
+      "city": "Texas",
+      "address": "Crowley Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cuero Public Library",
+      "city": "Texas",
+      "address": "Cuero Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Daingerfield Public Library",
+      "city": "Texas",
+      "address": "Daingerfield Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dallam-Hartley County Library",
+      "city": "Texas",
+      "address": "Dallam-Hartley County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dallas Public Library",
+      "city": "Texas",
+      "address": "Dallas Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jones Public Library",
+      "city": "Texas",
+      "address": "Jones Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "DeLeon City County Library",
+      "city": "Texas",
+      "address": "DeLeon City County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Decatur Public Library",
+      "city": "Texas",
+      "address": "Decatur Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Deer Park Public Library",
+      "city": "Texas",
+      "address": "Deer Park Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Val Verde County Library",
+      "city": "Texas",
+      "address": "Val Verde County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Travis Gateway Library District",
+      "city": "Texas",
+      "address": "East Travis Gateway Library District, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Denison Public Library",
+      "city": "Texas",
+      "address": "Denison Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Denton Public Library",
+      "city": "Texas",
+      "address": "Denton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Yoakum County/Cecil Bickley Library",
+      "city": "Texas",
+      "address": "Yoakum County/Cecil Bickley Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "DeSoto Public Library",
+      "city": "Texas",
+      "address": "DeSoto Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Driscoll Public Library",
+      "city": "Texas",
+      "address": "Driscoll Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "TLL Temple Memorial Library & Archives",
+      "city": "Texas",
+      "address": "TLL Temple Memorial Library & Archives, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dickinson Public Library",
+      "city": "Texas",
+      "address": "Dickinson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dilley Public Library",
+      "city": "Texas",
+      "address": "Dilley Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rhoads Memorial Library",
+      "city": "Texas",
+      "address": "Rhoads Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Donna Public Library",
+      "city": "Texas",
+      "address": "Donna Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dripping Springs Community Library",
+      "city": "Texas",
+      "address": "Dripping Springs Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dublin Public Library",
+      "city": "Texas",
+      "address": "Dublin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Killgore Memorial Library",
+      "city": "Texas",
+      "address": "Killgore Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Duncanville Public Library",
+      "city": "Texas",
+      "address": "Duncanville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Eula & David Wintermann Library",
+      "city": "Texas",
+      "address": "Eula & David Wintermann Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Eagle Pass Public Library",
+      "city": "Texas",
+      "address": "Eagle Pass Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Springlake-Earth Community Library",
+      "city": "Texas",
+      "address": "Springlake-Earth Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Centennial Memorial Library",
+      "city": "Texas",
+      "address": "Centennial Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dustin Michael Sekula Memorial Library",
+      "city": "Texas",
+      "address": "Dustin Michael Sekula Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jackson County Memorial Library",
+      "city": "Texas",
+      "address": "Jackson County Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "El Paso Public Library",
+      "city": "Texas",
+      "address": "El Paso Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ilumina Public Library",
+      "city": "Texas",
+      "address": "Ilumina Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Schleicher County Public Library",
+      "city": "Texas",
+      "address": "Schleicher County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Electra Public Library",
+      "city": "Texas",
+      "address": "Electra Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Elgin Public Library",
+      "city": "Texas",
+      "address": "Elgin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Elsa Public Library",
+      "city": "Texas",
+      "address": "Elsa Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rains County Public Library",
+      "city": "Texas",
+      "address": "Rains County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ennis Public Library",
+      "city": "Texas",
+      "address": "Ennis Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Euless Public Library",
+      "city": "Texas",
+      "address": "Euless Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fairfield Library",
+      "city": "Texas",
+      "address": "Fairfield Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ed Rachal Memorial Library",
+      "city": "Texas",
+      "address": "Ed Rachal Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Falls City Public Library",
+      "city": "Texas",
+      "address": "Falls City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Farmers Branch Manske Public Library",
+      "city": "Texas",
+      "address": "Farmers Branch Manske Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Charles J Rike Memorial Library",
+      "city": "Texas",
+      "address": "Charles J Rike Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ferris Public Library",
+      "city": "Texas",
+      "address": "Ferris Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Florence Public Library",
+      "city": "Texas",
+      "address": "Florence Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wilson County Public Libraries",
+      "city": "Texas",
+      "address": "Wilson County Public Libraries, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Flower Mound Public Library",
+      "city": "Texas",
+      "address": "Flower Mound Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Floyd County Library",
+      "city": "Texas",
+      "address": "Floyd County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Forest Hill Public Library",
+      "city": "Texas",
+      "address": "Forest Hill Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jeff Davis County Library",
+      "city": "Texas",
+      "address": "Jeff Davis County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fort Stockton Public Library",
+      "city": "Texas",
+      "address": "Fort Stockton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fort Worth Public Library",
+      "city": "Texas",
+      "address": "Fort Worth Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Robertson County Carnegie Library",
+      "city": "Texas",
+      "address": "Robertson County Carnegie Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Frankston Depot Library",
+      "city": "Texas",
+      "address": "Frankston Depot Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pioneer Memorial Library",
+      "city": "Texas",
+      "address": "Pioneer Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Friendswood Public Library",
+      "city": "Texas",
+      "address": "Friendswood Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Friona Public Library",
+      "city": "Texas",
+      "address": "Friona Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Frisco Public Library",
+      "city": "Texas",
+      "address": "Frisco Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cooke County Library",
+      "city": "Texas",
+      "address": "Cooke County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rosenberg Library",
+      "city": "Texas",
+      "address": "Rosenberg Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "City of Garden Ridge Library",
+      "city": "Texas",
+      "address": "City of Garden Ridge Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nicholson Memorial Library System",
+      "city": "Texas",
+      "address": "Nicholson Memorial Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gatesville Public Library",
+      "city": "Texas",
+      "address": "Gatesville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Live Oak County Library",
+      "city": "Texas",
+      "address": "Live Oak County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Georgetown Public Library",
+      "city": "Texas",
+      "address": "Georgetown Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Giddings Public Library and Cultural Center",
+      "city": "Texas",
+      "address": "Giddings Public Library and Cultural Center, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Upshur County Library",
+      "city": "Texas",
+      "address": "Upshur County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lee-Bardwell Public Library",
+      "city": "Texas",
+      "address": "Lee-Bardwell Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jennie Trent Dew Library",
+      "city": "Texas",
+      "address": "Jennie Trent Dew Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Goliad County Library",
+      "city": "Texas",
+      "address": "Goliad County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gonzales Public Library",
+      "city": "Texas",
+      "address": "Gonzales Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Library of Graham",
+      "city": "Texas",
+      "address": "Library of Graham, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hood County Public Library",
+      "city": "Texas",
+      "address": "Hood County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grand Prairie Public Library System",
+      "city": "Texas",
+      "address": "Grand Prairie Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grand Saline Public Library",
+      "city": "Texas",
+      "address": "Grand Saline Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grapeland Public Library",
+      "city": "Texas",
+      "address": "Grapeland Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grapevine Public Library",
+      "city": "Texas",
+      "address": "Grapevine Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "W Walworth Harrison Public Library",
+      "city": "Texas",
+      "address": "W Walworth Harrison Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Groesbeck Public Library",
+      "city": "Texas",
+      "address": "Groesbeck Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gunter Library and Museum",
+      "city": "Texas",
+      "address": "Gunter Library and Museum, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Guthrie CSD & King County Consolidated Library",
+      "city": "Texas",
+      "address": "Guthrie CSD & King County Consolidated Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Friench Simpson Memorial Library",
+      "city": "Texas",
+      "address": "Friench Simpson Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Haltom City Public Library",
+      "city": "Texas",
+      "address": "Haltom City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hamilton Public Library",
+      "city": "Texas",
+      "address": "Hamilton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stewart C Meyer Library",
+      "city": "Texas",
+      "address": "Stewart C Meyer Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Harlingen Public Library",
+      "city": "Texas",
+      "address": "Harlingen Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Harper Library",
+      "city": "Texas",
+      "address": "Harper Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Haskell County Library",
+      "city": "Texas",
+      "address": "Haskell County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Haslet Public Library",
+      "city": "Texas",
+      "address": "Haslet Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Allen Memorial Public Library",
+      "city": "Texas",
+      "address": "Allen Memorial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Smith-Welch Memorial Library",
+      "city": "Texas",
+      "address": "Smith-Welch Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "JR Huffman Public Library",
+      "city": "Texas",
+      "address": "JR Huffman Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Waller County Library",
+      "city": "Texas",
+      "address": "Waller County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rusk County Library System",
+      "city": "Texas",
+      "address": "Rusk County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Edwards Public Library",
+      "city": "Texas",
+      "address": "Edwards Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Deaf Smith County Library",
+      "city": "Texas",
+      "address": "Deaf Smith County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hewitt Public Library",
+      "city": "Texas",
+      "address": "Hewitt Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hidalgo Public Library",
+      "city": "Texas",
+      "address": "Hidalgo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Highland Park Library",
+      "city": "Texas",
+      "address": "Highland Park Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hillsboro City Library",
+      "city": "Texas",
+      "address": "Hillsboro City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Genevieve Miller Hitchcock Public Library",
+      "city": "Texas",
+      "address": "Genevieve Miller Hitchcock Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hondo Public Library",
+      "city": "Texas",
+      "address": "Hondo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Honey Grove Library & Learning Center",
+      "city": "Texas",
+      "address": "Honey Grove Library & Learning Center, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Houston Public Library",
+      "city": "Texas",
+      "address": "Houston Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Harris County Public Library",
+      "city": "Texas",
+      "address": "Harris County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Howe Community Library",
+      "city": "Texas",
+      "address": "Howe Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hughes Springs Area Public Library",
+      "city": "Texas",
+      "address": "Hughes Springs Area Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McMullen Memorial Library",
+      "city": "Texas",
+      "address": "McMullen Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Huntsville Public Library",
+      "city": "Texas",
+      "address": "Huntsville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hurst Public Library",
+      "city": "Texas",
+      "address": "Hurst Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hutchins-Atwell Public Library",
+      "city": "Texas",
+      "address": "Hutchins-Atwell Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hutto Public Library",
+      "city": "Texas",
+      "address": "Hutto Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Imperial Public Library",
+      "city": "Texas",
+      "address": "Imperial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "HIDALGO COUNTY FEDERATED LIBRARY SYSTEM",
+      "city": "Texas",
+      "address": "HIDALGO COUNTY FEDERATED LIBRARY SYSTEM, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ingleside Public Library",
+      "city": "Texas",
+      "address": "Ingleside Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tom Burnett Memorial Library",
+      "city": "Texas",
+      "address": "Tom Burnett Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Iraan Public Library",
+      "city": "Texas",
+      "address": "Iraan Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Irving Public Library",
+      "city": "Texas",
+      "address": "Irving Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gladys Johnson Ritchie Public Library",
+      "city": "Texas",
+      "address": "Gladys Johnson Ritchie Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jacksonville Public Library",
+      "city": "Texas",
+      "address": "Jacksonville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jarrell Community Library and Resource Center",
+      "city": "Texas",
+      "address": "Jarrell Community Library and Resource Center, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jasper Public Library",
+      "city": "Texas",
+      "address": "Jasper Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kent County Library",
+      "city": "Texas",
+      "address": "Kent County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jefferson Carnegie Library",
+      "city": "Texas",
+      "address": "Jefferson Carnegie Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Johnson City Library",
+      "city": "Texas",
+      "address": "Johnson City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jonestown Community Library",
+      "city": "Texas",
+      "address": "Jonestown Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Joshua School & Public Library",
+      "city": "Texas",
+      "address": "Joshua School & Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jourdanton Community Library",
+      "city": "Texas",
+      "address": "Jourdanton Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kimble County Library",
+      "city": "Texas",
+      "address": "Kimble County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mary Emma Tate Community Library",
+      "city": "Texas",
+      "address": "Mary Emma Tate Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Karnes City Public Library",
+      "city": "Texas",
+      "address": "Karnes City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kaufman County Library",
+      "city": "Texas",
+      "address": "Kaufman County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Keller Public Library",
+      "city": "Texas",
+      "address": "Keller Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "The Library at Cedar Creek Lake",
+      "city": "Texas",
+      "address": "The Library at Cedar Creek Lake, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kendalia Public Library",
+      "city": "Texas",
+      "address": "Kendalia Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kenedy Public Library",
+      "city": "Texas",
+      "address": "Kenedy Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kennedale Public Library",
+      "city": "Texas",
+      "address": "Kennedale Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Winkler County Library",
+      "city": "Texas",
+      "address": "Winkler County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Butt-Holdsworth Memorial Library",
+      "city": "Texas",
+      "address": "Butt-Holdsworth Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kilgore Public Library",
+      "city": "Texas",
+      "address": "Kilgore Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Killeen Public Library",
+      "city": "Texas",
+      "address": "Killeen Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Robert J Kleberg Public Library",
+      "city": "Texas",
+      "address": "Robert J Kleberg Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kirbyville Public Library",
+      "city": "Texas",
+      "address": "Kirbyville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Krum Public Library",
+      "city": "Texas",
+      "address": "Krum Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kyle Public Library",
+      "city": "Texas",
+      "address": "Kyle Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bailey H Dunlap Memorial Library",
+      "city": "Texas",
+      "address": "Bailey H Dunlap Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fayette Public Library",
+      "city": "Texas",
+      "address": "Fayette Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "La Joya Municipal Library",
+      "city": "Texas",
+      "address": "La Joya Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "La Marque Public Library",
+      "city": "Texas",
+      "address": "La Marque Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lago Vista Public Library",
+      "city": "Texas",
+      "address": "Lago Vista Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Laguna Vista Public Library",
+      "city": "Texas",
+      "address": "Laguna Vista Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Dallas Library",
+      "city": "Texas",
+      "address": "Lake Dallas Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mary Lou Reddick Public Library",
+      "city": "Texas",
+      "address": "Mary Lou Reddick Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lakehills Area Library",
+      "city": "Texas",
+      "address": "Lakehills Area Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Travis Community Library",
+      "city": "Texas",
+      "address": "Lake Travis Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dawson County Public Library",
+      "city": "Texas",
+      "address": "Dawson County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lampasas Public Library",
+      "city": "Texas",
+      "address": "Lampasas Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Laredo Public Library",
+      "city": "Texas",
+      "address": "Laredo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Helen Hall Library",
+      "city": "Texas",
+      "address": "Helen Hall Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Real County Public Library Leakey",
+      "city": "Texas",
+      "address": "Real County Public Library Leakey, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Leander Public Library",
+      "city": "Texas",
+      "address": "Leander Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Leon Valley Public Library",
+      "city": "Texas",
+      "address": "Leon Valley Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Leonard Public Library",
+      "city": "Texas",
+      "address": "Leonard Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hockley County Memorial Library",
+      "city": "Texas",
+      "address": "Hockley County Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lewisville Public Library",
+      "city": "Texas",
+      "address": "Lewisville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Liberty Municipal Library",
+      "city": "Texas",
+      "address": "Liberty Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Liberty Hill Public Library",
+      "city": "Texas",
+      "address": "Liberty Hill Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lillie Russell Memorial Library",
+      "city": "Texas",
+      "address": "Lillie Russell Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Linden Public Library",
+      "city": "Texas",
+      "address": "Linden Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Little Elm Public Library",
+      "city": "Texas",
+      "address": "Little Elm Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lamb County Library",
+      "city": "Texas",
+      "address": "Lamb County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Livingston Municipal Library",
+      "city": "Texas",
+      "address": "Livingston Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Llano County Library System",
+      "city": "Texas",
+      "address": "Llano County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dr Eugene Clark Library",
+      "city": "Texas",
+      "address": "Dr Eugene Clark Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lone Oak Area Public Library",
+      "city": "Texas",
+      "address": "Lone Oak Area Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Longview Public Library",
+      "city": "Texas",
+      "address": "Longview Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ethel L Whipple Memorial Library",
+      "city": "Texas",
+      "address": "Ethel L Whipple Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lubbock Public Library",
+      "city": "Texas",
+      "address": "Lubbock Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kurth Memorial Library",
+      "city": "Texas",
+      "address": "Kurth Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "JB Nickells Memorial Library",
+      "city": "Texas",
+      "address": "JB Nickells Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lumberton Public Library",
+      "city": "Texas",
+      "address": "Lumberton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lytle Public Library",
+      "city": "Texas",
+      "address": "Lytle Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tri-County Library",
+      "city": "Texas",
+      "address": "Tri-County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Madison County Library",
+      "city": "Texas",
+      "address": "Madison County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mansfield Public Library",
+      "city": "Texas",
+      "address": "Mansfield Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marathon Public Library and History Museum",
+      "city": "Texas",
+      "address": "Marathon Public Library and History Museum, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marfa Public Library",
+      "city": "Texas",
+      "address": "Marfa Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marion Community Library",
+      "city": "Texas",
+      "address": "Marion Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marshall Public Library",
+      "city": "Texas",
+      "address": "Marshall Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nancy Nail Memorial Library",
+      "city": "Texas",
+      "address": "Nancy Nail Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Martindale Community Library",
+      "city": "Texas",
+      "address": "Martindale Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mason County M Beven Eckert Memorial Library",
+      "city": "Texas",
+      "address": "Mason County M Beven Eckert Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Motley County Library",
+      "city": "Texas",
+      "address": "Motley County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mathis Public Library",
+      "city": "Texas",
+      "address": "Mathis Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Maud Public Library",
+      "city": "Texas",
+      "address": "Maud Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McAllen Public Library",
+      "city": "Texas",
+      "address": "McAllen Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Upton County Public Library",
+      "city": "Texas",
+      "address": "Upton County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McGinley Memorial Public Library",
+      "city": "Texas",
+      "address": "McGinley Memorial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McKinney Public Library System",
+      "city": "Texas",
+      "address": "McKinney Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lovett Memorial Library McLean",
+      "city": "Texas",
+      "address": "Lovett Memorial Library McLean, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Medina Community Library",
+      "city": "Texas",
+      "address": "Medina Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Melissa Public Library",
+      "city": "Texas",
+      "address": "Melissa Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Memphis Public Library",
+      "city": "Texas",
+      "address": "Memphis Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Menard Public Library",
+      "city": "Texas",
+      "address": "Menard Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dr Hector P Garcia Memorial Library",
+      "city": "Texas",
+      "address": "Dr Hector P Garcia Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Meridian Public Library",
+      "city": "Texas",
+      "address": "Meridian Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "MB Noelke Jr Memorial Library",
+      "city": "Texas",
+      "address": "MB Noelke Jr Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mesquite Public Library",
+      "city": "Texas",
+      "address": "Mesquite Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gibbs Memorial Library",
+      "city": "Texas",
+      "address": "Gibbs Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Midland County Public Library",
+      "city": "Texas",
+      "address": "Midland County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Midlothian Public Library",
+      "city": "Texas",
+      "address": "Midlothian Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mineola Memorial Library",
+      "city": "Texas",
+      "address": "Mineola Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Boyce Ditto Public Library",
+      "city": "Texas",
+      "address": "Boyce Ditto Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Speer Memorial Library",
+      "city": "Texas",
+      "address": "Speer Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ward County Library",
+      "city": "Texas",
+      "address": "Ward County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Moody Community Library",
+      "city": "Texas",
+      "address": "Moody Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cochran County Love Memorial Library",
+      "city": "Texas",
+      "address": "Cochran County Love Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mount Pleasant Public Library",
+      "city": "Texas",
+      "address": "Mount Pleasant Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Franklin County Library",
+      "city": "Texas",
+      "address": "Franklin County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Muleshoe Area Public Library",
+      "city": "Texas",
+      "address": "Muleshoe Area Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Munday City-County Library",
+      "city": "Texas",
+      "address": "Munday City-County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Judy B McDonald Public Library",
+      "city": "Texas",
+      "address": "Judy B McDonald Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Natalia Veterans Memorial Library",
+      "city": "Texas",
+      "address": "Natalia Veterans Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Navasota Public Library",
+      "city": "Texas",
+      "address": "Navasota Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marion & Ed Hughes Public Library",
+      "city": "Texas",
+      "address": "Marion & Ed Hughes Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "New Boston Public Library",
+      "city": "Texas",
+      "address": "New Boston Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "New Braunfels Public Library",
+      "city": "Texas",
+      "address": "New Braunfels Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "New Waverly Public Library",
+      "city": "Texas",
+      "address": "New Waverly Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Newark Public Library",
+      "city": "Texas",
+      "address": "Newark Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Newton County Public Library",
+      "city": "Texas",
+      "address": "Newton County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Noonday Community Library",
+      "city": "Texas",
+      "address": "Noonday Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Richland Hills Public Library",
+      "city": "Texas",
+      "address": "North Richland Hills Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ector County Library",
+      "city": "Texas",
+      "address": "Ector County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Olney Community Library and Arts Center",
+      "city": "Texas",
+      "address": "Olney Community Library and Arts Center, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Olton Area Library",
+      "city": "Texas",
+      "address": "Olton Area Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Onalaska Public Library",
+      "city": "Texas",
+      "address": "Onalaska Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Orange Public Library",
+      "city": "Texas",
+      "address": "Orange Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crockett County Public Library",
+      "city": "Texas",
+      "address": "Crockett County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bicentennial City-County Library",
+      "city": "Texas",
+      "address": "Bicentennial City-County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Palacios Library Inc",
+      "city": "Texas",
+      "address": "Palacios Library Inc, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Palestine Public Library",
+      "city": "Texas",
+      "address": "Palestine Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Palmview Municipal Library",
+      "city": "Texas",
+      "address": "Palmview Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lovett Memorial Library Pampa",
+      "city": "Texas",
+      "address": "Lovett Memorial Library Pampa, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carson County Public Library",
+      "city": "Texas",
+      "address": "Carson County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Paris Public Library",
+      "city": "Texas",
+      "address": "Paris Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pasadena Public Library",
+      "city": "Texas",
+      "address": "Pasadena Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pearsall Public Library",
+      "city": "Texas",
+      "address": "Pearsall Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Reeves County Library",
+      "city": "Texas",
+      "address": "Reeves County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Penitas Public Library",
+      "city": "Texas",
+      "address": "Penitas Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Perry Memorial Library",
+      "city": "Texas",
+      "address": "Perry Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pflugerville Public Library",
+      "city": "Texas",
+      "address": "Pflugerville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pharr Memorial Library",
+      "city": "Texas",
+      "address": "Pharr Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pilot Point Community Library",
+      "city": "Texas",
+      "address": "Pilot Point Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Arthur Temple Sr Memorial Library",
+      "city": "Texas",
+      "address": "Arthur Temple Sr Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pittsburg-Camp County Public Library",
+      "city": "Texas",
+      "address": "Pittsburg-Camp County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Yoakum County Library",
+      "city": "Texas",
+      "address": "Yoakum County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Unger Memorial Library",
+      "city": "Texas",
+      "address": "Unger Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Plano Public Library System",
+      "city": "Texas",
+      "address": "Plano Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pleasanton Public Library",
+      "city": "Texas",
+      "address": "Pleasanton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Betty Foster Public Library",
+      "city": "Texas",
+      "address": "Betty Foster Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "William R Bill Ellis Memorial Library",
+      "city": "Texas",
+      "address": "William R Bill Ellis Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Port Arthur Public Library",
+      "city": "Texas",
+      "address": "Port Arthur Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Port Isabel Public Library",
+      "city": "Texas",
+      "address": "Port Isabel Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Calhoun County Public Library",
+      "city": "Texas",
+      "address": "Calhoun County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Effie & Wilton Hebert Public Library",
+      "city": "Texas",
+      "address": "Effie & Wilton Hebert Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bell/Whittington Public Library",
+      "city": "Texas",
+      "address": "Bell/Whittington Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Post Public Library",
+      "city": "Texas",
+      "address": "Post Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Poteet Public Library",
+      "city": "Texas",
+      "address": "Poteet Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pottsboro Area Public Library",
+      "city": "Texas",
+      "address": "Pottsboro Area Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Presidio Public Library",
+      "city": "Texas",
+      "address": "Presidio Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lois Nelson Public Library",
+      "city": "Texas",
+      "address": "Lois Nelson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Prosper Community Library",
+      "city": "Texas",
+      "address": "Prosper Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Thompson Sawyer Public Library",
+      "city": "Texas",
+      "address": "Thompson Sawyer Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Quemado Public Library",
+      "city": "Texas",
+      "address": "Quemado Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Caprock Public Library",
+      "city": "Texas",
+      "address": "Caprock Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Quitman Public Library",
+      "city": "Texas",
+      "address": "Quitman Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ranger City Library",
+      "city": "Texas",
+      "address": "Ranger City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rankin Public Library",
+      "city": "Texas",
+      "address": "Rankin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Red Oak Public Library",
+      "city": "Texas",
+      "address": "Red Oak Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dennis M O'Connor Public Library",
+      "city": "Texas",
+      "address": "Dennis M O'Connor Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rhome Community Library",
+      "city": "Texas",
+      "address": "Rhome Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Richardson Public Library",
+      "city": "Texas",
+      "address": "Richardson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Richland Hills Public Library",
+      "city": "Texas",
+      "address": "Richland Hills Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fort Bend County Libraries",
+      "city": "Texas",
+      "address": "Fort Bend County Libraries, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rio Grande City Public Library",
+      "city": "Texas",
+      "address": "Rio Grande City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rio Hondo Public Library",
+      "city": "Texas",
+      "address": "Rio Hondo Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Roanoke Public Library",
+      "city": "Texas",
+      "address": "Roanoke Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Coke County Library",
+      "city": "Texas",
+      "address": "Coke County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nueces County Public Libraries",
+      "city": "Texas",
+      "address": "Nueces County Public Libraries, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lucy Hill Patterson Memorial Library",
+      "city": "Texas",
+      "address": "Lucy Hill Patterson Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Aransas County Public Library",
+      "city": "Texas",
+      "address": "Aransas County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Claud H Gilmer Memorial Library",
+      "city": "Texas",
+      "address": "Claud H Gilmer Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rockwall County Library",
+      "city": "Texas",
+      "address": "Rockwall County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "D Brown Memorial Library",
+      "city": "Texas",
+      "address": "D Brown Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rotan Public Library",
+      "city": "Texas",
+      "address": "Rotan Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Round Rock Public Library System",
+      "city": "Texas",
+      "address": "Round Rock Public Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Round Top Family Library",
+      "city": "Texas",
+      "address": "Round Top Family Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rowlett Public Library",
+      "city": "Texas",
+      "address": "Rowlett Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "CF Goodwin Public Library",
+      "city": "Texas",
+      "address": "CF Goodwin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Runge Public Library",
+      "city": "Texas",
+      "address": "Runge Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Singletary Memorial Library",
+      "city": "Texas",
+      "address": "Singletary Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sabinal Public Library",
+      "city": "Texas",
+      "address": "Sabinal Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sachse Public Library",
+      "city": "Texas",
+      "address": "Sachse Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Saginaw Public Library",
+      "city": "Texas",
+      "address": "Saginaw Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Salado Public Library District",
+      "city": "Texas",
+      "address": "Salado Public Library District, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tom Green County Library System",
+      "city": "Texas",
+      "address": "Tom Green County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Antonio Public Library",
+      "city": "Texas",
+      "address": "San Antonio Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech",
+      "city": "Texas",
+      "address": "BiblioTech, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Augustine Public Library",
+      "city": "Texas",
+      "address": "San Augustine Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Benito Public Library",
+      "city": "Texas",
+      "address": "San Benito Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Juan Memorial Library",
+      "city": "Texas",
+      "address": "San Juan Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Marcos Public Library",
+      "city": "Texas",
+      "address": "San Marcos Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rylander Memorial Library",
+      "city": "Texas",
+      "address": "Rylander Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Karnes County FLS",
+      "city": "Texas",
+      "address": "Karnes County FLS, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Terrell County Public Library",
+      "city": "Texas",
+      "address": "Terrell County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sanger Public Library",
+      "city": "Texas",
+      "address": "Sanger Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mae S Bruce Library",
+      "city": "Texas",
+      "address": "Mae S Bruce Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Schertz Public Library",
+      "city": "Texas",
+      "address": "Schertz Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Schulenburg Public Library",
+      "city": "Texas",
+      "address": "Schulenburg Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Seagoville Public Library",
+      "city": "Texas",
+      "address": "Seagoville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Virgil & Josephine Gordon Memorial Library",
+      "city": "Texas",
+      "address": "Virgil & Josephine Gordon Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Seguin Public Library",
+      "city": "Texas",
+      "address": "Seguin Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gaines County Library",
+      "city": "Texas",
+      "address": "Gaines County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shallowater School County Library",
+      "city": "Texas",
+      "address": "Shallowater School County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shamrock Community Library",
+      "city": "Texas",
+      "address": "Shamrock Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shepherd Public Library",
+      "city": "Texas",
+      "address": "Shepherd Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sherman Public Library",
+      "city": "Texas",
+      "address": "Sherman Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shiner Public Library",
+      "city": "Texas",
+      "address": "Shiner Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Silsbee Public Library",
+      "city": "Texas",
+      "address": "Silsbee Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sinton Public Library",
+      "city": "Texas",
+      "address": "Sinton Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Slaton City Library",
+      "city": "Texas",
+      "address": "Slaton City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Smithville Public Library",
+      "city": "Texas",
+      "address": "Smithville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Scurry County Library",
+      "city": "Texas",
+      "address": "Scurry County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sutton County Library",
+      "city": "Texas",
+      "address": "Sutton County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alma M Carpenter Public Library",
+      "city": "Texas",
+      "address": "Alma M Carpenter Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southlake Public Library",
+      "city": "Texas",
+      "address": "Southlake Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hansford County Library",
+      "city": "Texas",
+      "address": "Hansford County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Springtown Public Library",
+      "city": "Texas",
+      "address": "Springtown Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dickens County Spur Public Library",
+      "city": "Texas",
+      "address": "Dickens County Spur Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stamford Carnegie Library",
+      "city": "Texas",
+      "address": "Stamford Carnegie Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Martin County Library",
+      "city": "Texas",
+      "address": "Martin County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stephenville Public Library",
+      "city": "Texas",
+      "address": "Stephenville Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sterling County Public Library",
+      "city": "Texas",
+      "address": "Sterling County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sherman County Public Library",
+      "city": "Texas",
+      "address": "Sherman County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sullivan City Public Library",
+      "city": "Texas",
+      "address": "Sullivan City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sulphur Springs Public Library",
+      "city": "Texas",
+      "address": "Sulphur Springs Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "City of Sundown Library",
+      "city": "Texas",
+      "address": "City of Sundown Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Doris Padgett Library",
+      "city": "Texas",
+      "address": "Doris Padgett Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "County-City Library",
+      "city": "Texas",
+      "address": "County-City Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Taft Public Library",
+      "city": "Texas",
+      "address": "Taft Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "City County Library",
+      "city": "Texas",
+      "address": "City County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tarkington Community Library Inc",
+      "city": "Texas",
+      "address": "Tarkington Community Library Inc, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Taylor Public Library",
+      "city": "Texas",
+      "address": "Taylor Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Teague Public Library",
+      "city": "Texas",
+      "address": "Teague Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Temple Public Library",
+      "city": "Texas",
+      "address": "Temple Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Riter C Hulsey Public Library",
+      "city": "Texas",
+      "address": "Riter C Hulsey Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Texarkana Public Library",
+      "city": "Texas",
+      "address": "Texarkana Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Moore Memorial Public Library",
+      "city": "Texas",
+      "address": "Moore Memorial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "The Colony Public Library",
+      "city": "Texas",
+      "address": "The Colony Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Depot Public Library",
+      "city": "Texas",
+      "address": "Depot Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Timpson Public Library",
+      "city": "Texas",
+      "address": "Timpson Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cameron-J Jarvis Troup Municipal Library",
+      "city": "Texas",
+      "address": "Cameron-J Jarvis Troup Municipal Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Swisher County Library",
+      "city": "Texas",
+      "address": "Swisher County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tyler Public Library",
+      "city": "Texas",
+      "address": "Tyler Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Universal City Public Library",
+      "city": "Texas",
+      "address": "Universal City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "University Park Public Library",
+      "city": "Texas",
+      "address": "University Park Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Utopia Memorial Library",
+      "city": "Texas",
+      "address": "Utopia Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "El Progreso Memorial Library",
+      "city": "Texas",
+      "address": "El Progreso Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Valley Mills Public Library",
+      "city": "Texas",
+      "address": "Valley Mills Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Van Alstyne Public Library",
+      "city": "Texas",
+      "address": "Van Alstyne Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Van Horn City County Library",
+      "city": "Texas",
+      "address": "Van Horn City County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Oldham County Public Library",
+      "city": "Texas",
+      "address": "Oldham County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Joe A Hall High School and Community Library",
+      "city": "Texas",
+      "address": "Joe A Hall High School and Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carnegie City-County Library",
+      "city": "Texas",
+      "address": "Carnegie City-County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Victoria Public Library",
+      "city": "Texas",
+      "address": "Victoria Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Vidor Public Library",
+      "city": "Texas",
+      "address": "Vidor Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Waco-McLennan County Library",
+      "city": "Texas",
+      "address": "Waco-McLennan County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Austin County Library System",
+      "city": "Texas",
+      "address": "Austin County Library System, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Waskom Public Library",
+      "city": "Texas",
+      "address": "Waskom Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Watauga Public Library",
+      "city": "Texas",
+      "address": "Watauga Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Nicholas P Sims Library & Lyceum",
+      "city": "Texas",
+      "address": "Nicholas P Sims Library & Lyceum, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Weatherford Public Library",
+      "city": "Texas",
+      "address": "Weatherford Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Weimar Public Library",
+      "city": "Texas",
+      "address": "Weimar Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Collingsworth Public Library",
+      "city": "Texas",
+      "address": "Collingsworth Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rube Sessions Memorial Library",
+      "city": "Texas",
+      "address": "Rube Sessions Memorial Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mayor Joe V Sanchez Public Library",
+      "city": "Texas",
+      "address": "Mayor Joe V Sanchez Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West Public Library",
+      "city": "Texas",
+      "address": "West Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tawakoni Area Public Library",
+      "city": "Texas",
+      "address": "Tawakoni Area Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wharton County Library",
+      "city": "Texas",
+      "address": "Wharton County Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "White Oak School Community Library",
+      "city": "Texas",
+      "address": "White Oak School Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "White Settlement Public Library",
+      "city": "Texas",
+      "address": "White Settlement Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Whitehouse Community Library",
+      "city": "Texas",
+      "address": "Whitehouse Community Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Whitesboro Public Library",
+      "city": "Texas",
+      "address": "Whitesboro Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Whitewright Public Library",
+      "city": "Texas",
+      "address": "Whitewright Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Whitney Library",
+      "city": "Texas",
+      "address": "Lake Whitney Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wichita Falls Public Library",
+      "city": "Texas",
+      "address": "Wichita Falls Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gilliam Memorial Public Library",
+      "city": "Texas",
+      "address": "Gilliam Memorial Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wimberley Village Library",
+      "city": "Texas",
+      "address": "Wimberley Village Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Winters Public Library",
+      "city": "Texas",
+      "address": "Winters Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wolfe City Public Library",
+      "city": "Texas",
+      "address": "Wolfe City Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "City of Wolfforth Library",
+      "city": "Texas",
+      "address": "City of Wolfforth Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Allan Shivers Library & Museum",
+      "city": "Texas",
+      "address": "Allan Shivers Library & Museum, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rita & Truett Smith Public Library",
+      "city": "Texas",
+      "address": "Rita & Truett Smith Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carl & Mary Welhausen Library",
+      "city": "Texas",
+      "address": "Carl & Mary Welhausen Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Yorktown Public Library",
+      "city": "Texas",
+      "address": "Yorktown Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Olga V Figueroa Zapata County Public Library",
+      "city": "Texas",
+      "address": "Olga V Figueroa Zapata County Public Library, Texas",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Abilene Public Library South Branch",
+      "city": "Texas",
+      "address": "4310 Buffalo Gap Rd Suite 1246",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Abilene Public Library Mockingbird Branch",
+      "city": "Texas",
+      "address": "1326 N Mockingbird Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Orange Grove School/Public Library",
+      "city": "Texas",
+      "address": "PO Box 534",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Northwest Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2171",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southwest Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2171",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2171",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2171",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Chambers County Library",
+      "city": "Texas",
+      "address": "PO Box 520",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sam and Carmena Goss Memorial Branch Library",
+      "city": "Texas",
+      "address": "1 John Hall Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Juanita Hargraves Memorial Branch Library",
+      "city": "Texas",
+      "address": "108 East Fear Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Alvin Library",
+      "city": "Texas",
+      "address": "105 S Gordon St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Angleton Library",
+      "city": "Texas",
+      "address": "401 E Cedar St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brazoria Library",
+      "city": "Texas",
+      "address": "620 S Brooks St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clute Library",
+      "city": "Texas",
+      "address": "215 N Shanks St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Freeport Library",
+      "city": "Texas",
+      "address": "410 Brazosport Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Jackson Library",
+      "city": "Texas",
+      "address": "250 Circle Way St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Manvel Library",
+      "city": "Texas",
+      "address": "20514B Hwy 6",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tom Reid Library",
+      "city": "Texas",
+      "address": "3522 Liberty Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sweeny Library",
+      "city": "Texas",
+      "address": "205 W Ashley Wilson Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West Columbia Branch Library",
+      "city": "Texas",
+      "address": "518 E Brazos Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Danbury Library",
+      "city": "Texas",
+      "address": "1702 N Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West Pearland Library",
+      "city": "Texas",
+      "address": "11801 Shadow Creek Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Juvenile Justice Center",
+      "city": "Texas",
+      "address": "912 N Velasco",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Library and Recreation Center",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Northeast Branch Library",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Woodland West Branch Library",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Arlington Branch Library",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southeast Branch Library",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southwest Branch Library",
+      "city": "Texas",
+      "address": "PO Box 90231 MS 10-0100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Austin History Center Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carver Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Milwood Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Will Hampton at Oak Hill Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Eustasio Cepeda Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Howson Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Little Walnut Creek Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Menchaca Road Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ralph W Yarborough Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "St John Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "John Gillum Branch",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Willie Mae Kirk Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Old Quarry Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pleasant Hill Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Daniel E Ruiz Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Spicewood Springs Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Terrazas Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Twin Oaks Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "University Hills Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Austin Public Library Bookmobile",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Windsor Park Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southeast Austin Community Branch Library",
+      "city": "Texas",
+      "address": "PO Box 2287",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sargent Branch Library",
+      "city": "Texas",
+      "address": "1100 7th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Elmo R Willard Branch Library",
+      "city": "Texas",
+      "address": "PO Box 3827",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Maurine Gray Literacy Center",
+      "city": "Texas",
+      "address": "PO Box 3827",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "RC Miller Memorial Library",
+      "city": "Texas",
+      "address": "PO Box 3827",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tyrrell Historical Library",
+      "city": "Texas",
+      "address": "PO Box 3827",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Theodore Johns Branch Library",
+      "city": "Texas",
+      "address": "PO Box 3827",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hutchinson County Library - Fritch",
+      "city": "Texas",
+      "address": "205 N Cornell Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hutchinson County Library - Stinnett",
+      "city": "Texas",
+      "address": "PO Box 478",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southmost Branch Library",
+      "city": "Texas",
+      "address": "4320 Southmost Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brownwood Local History & Genealogy Library",
+      "city": "Texas",
+      "address": "213 S Broadway St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carnegie History Center",
+      "city": "Texas",
+      "address": "111 S Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clara B Mounce Public Library",
+      "city": "Texas",
+      "address": "201 E 26th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Larry J Ringer Public Library",
+      "city": "Texas",
+      "address": "1818 Harvey Mitchell Pkwy S",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Spicewood Community Library",
+      "city": "Texas",
+      "address": "PO Box 463",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bertram Free Library",
+      "city": "Texas",
+      "address": "170 S Gabriel St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Oakalla Public Library",
+      "city": "Texas",
+      "address": "28981 FM 963",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Herman Brown Free Library",
+      "city": "Texas",
+      "address": "100 E Washington St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Marble Falls Public Library",
+      "city": "Texas",
+      "address": "101 Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "LAKEmobile",
+      "city": "Texas",
+      "address": "16311 S Access Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carrollton Public Library @ Hebron and Josey",
+      "city": "Texas",
+      "address": "4220 N Josey Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "George & Cynthia Woods Mitchell Library",
+      "city": "Texas",
+      "address": "8125 Ashlane Way",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Montgomery County Law Library",
+      "city": "Texas",
+      "address": "301 N Thompson St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kevin Brady Library",
+      "city": "Texas",
+      "address": "2250 Buckthorne Pl",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Malcolm Purvis Library-Magnolia",
+      "city": "Texas",
+      "address": "510 Melton St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Charles B Stewart-West Branch Library",
+      "city": "Texas",
+      "address": "202 Bessie Price Owens Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "RB Tullis Library",
+      "city": "Texas",
+      "address": "21569 US Hwy 59",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "South Regional Library",
+      "city": "Texas",
+      "address": "2101 Lake Robbins Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "RF Meador Branch Library",
+      "city": "Texas",
+      "address": "709 W Montgomery St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dr Clotilde P Garcia Public Library",
+      "city": "Texas",
+      "address": "5930 Brockhampton Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Anita & WT Neyland Public Library",
+      "city": "Texas",
+      "address": "1230 Carmel Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ben F McDonald Public Library",
+      "city": "Texas",
+      "address": "4044 Greenwood Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Owen R Hopkins Public Library",
+      "city": "Texas",
+      "address": "3202 McKinzie Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Janet F Harte Public Library",
+      "city": "Texas",
+      "address": "2629 Waldron Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "LaSalle County Library",
+      "city": "Texas",
+      "address": "PO Box 542",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "JH Wootters Express",
+      "city": "Texas",
+      "address": "709 E Houston Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lorenzo Library",
+      "city": "Texas",
+      "address": "PO Box 426",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ralls Library",
+      "city": "Texas",
+      "address": "PO Box 608",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Arcadia Park Branch Library",
+      "city": "Texas",
+      "address": "1302 N Justin Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grauwyler Park Branch Library",
+      "city": "Texas",
+      "address": "2146 Gilford St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Timberglen Branch Library",
+      "city": "Texas",
+      "address": "18505 Midway Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bookmarks @ NorthPark Center",
+      "city": "Texas",
+      "address": "8687 N Central Expy Ste 1514",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Prairie Creek Branch Library",
+      "city": "Texas",
+      "address": "9609 Lake June Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "White Rock Hills Branch Library",
+      "city": "Texas",
+      "address": "9150 Ferguson Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Vickery Park Branch Library",
+      "city": "Texas",
+      "address": "8333 Park Lane",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Audelia Road Branch Library",
+      "city": "Texas",
+      "address": "10045 Audelia Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lochwood Branch Library",
+      "city": "Texas",
+      "address": "11221 Lochwood Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Forest Green Branch Library",
+      "city": "Texas",
+      "address": "9619 Greenville Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fretz Park Branch Library",
+      "city": "Texas",
+      "address": "6990 Belt Line Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hampton-Illinois Branch Library",
+      "city": "Texas",
+      "address": "2951 S Hampton Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Highland Hills Branch Library",
+      "city": "Texas",
+      "address": "6200 Bonnie View Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lakewood Branch Library",
+      "city": "Texas",
+      "address": "6121 Worth St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Paul Laurence Dunbar Lancaster-Kiest Branch Library",
+      "city": "Texas",
+      "address": "2008 E Kiest Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Martin Luther King Jr Library/Learning Center",
+      "city": "Texas",
+      "address": "2922 Martin Luther King Jr Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Oak Cliff Branch Library",
+      "city": "Texas",
+      "address": "302 W 10th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Oak Lawn Branch Library",
+      "city": "Texas",
+      "address": "4100 Cedar Springs Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Park Forest Branch Library",
+      "city": "Texas",
+      "address": "3421 Forest Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pleasant Grove Branch Library",
+      "city": "Texas",
+      "address": "7310 Lake June Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Polk-Wisdom Branch Library",
+      "city": "Texas",
+      "address": "7151 Library Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Preston Royal Branch Library",
+      "city": "Texas",
+      "address": "5626 Royal Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Renner Frankford Branch Library",
+      "city": "Texas",
+      "address": "6400 Frankford Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Skyline Branch Library",
+      "city": "Texas",
+      "address": "6006 Everglade Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bachman Lake Branch Library",
+      "city": "Texas",
+      "address": "9480 Webb Chapel Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dallas West Branch Library",
+      "city": "Texas",
+      "address": "2332 Singleton Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mountain Creek Branch Library",
+      "city": "Texas",
+      "address": "6102 Mountain Creek Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kleberg-Rylie Branch Library",
+      "city": "Texas",
+      "address": "1301 Edd Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Skillman Southwestern Branch Library",
+      "city": "Texas",
+      "address": "5707 Skillman St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Val Verde County Branch Library",
+      "city": "Texas",
+      "address": "315 E Chapoy St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Denton Public Library South Branch",
+      "city": "Texas",
+      "address": "3228 Teasley Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Denton Public Library North Branch",
+      "city": "Texas",
+      "address": "3020 N Locust St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cactus Branch Library",
+      "city": "Texas",
+      "address": "PO Box 99",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Britain Memorial Library",
+      "city": "Texas",
+      "address": "PO Box 180",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clardy Fox Branch Library",
+      "city": "Texas",
+      "address": "5515 Robert Alva Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Judge Edward S Marquez Mission Valley Branch",
+      "city": "Texas",
+      "address": "610 N Yarbrough Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Memorial Park Branch Library",
+      "city": "Texas",
+      "address": "3200 Copper Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Westside Branch Library",
+      "city": "Texas",
+      "address": "125 Belvidere St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sergio Troncoso Branch Library",
+      "city": "Texas",
+      "address": "9321 Alameda Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bookmobile - El Paso Public Library",
+      "city": "Texas",
+      "address": "501 N Oregon St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Irving Schwartz Branch Library",
+      "city": "Texas",
+      "address": "1865 Dean Martin Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jenna Welch & Laura Bush Community Library",
+      "city": "Texas",
+      "address": "6701 S Desert Blvd Rm L 100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dorris Van Doren Regional Branch Library",
+      "city": "Texas",
+      "address": "551 E Redd Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Esperanza Acosta Moreno Regional Branch Library",
+      "city": "Texas",
+      "address": "12480 Pebble Hills Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jose Cisneros Cielo Vista Branch Library",
+      "city": "Texas",
+      "address": "1300 Hawkins Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kidsmobile",
+      "city": "Texas",
+      "address": "501 N Oregon St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Chamizal Branch Library",
+      "city": "Texas",
+      "address": "2119 Cypress Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Enrique Moreno Library",
+      "city": "Texas",
+      "address": "7380 Alameda Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Armijo Branch Library",
+      "city": "Texas",
+      "address": "620 E 7th Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Richard Burges Regional Branch Library",
+      "city": "Texas",
+      "address": "9600 Dyer St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sarah Bain Chandler Library",
+      "city": "Texas",
+      "address": "602 W Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jane Yelvington McCallum Public Library",
+      "city": "Texas",
+      "address": "2954 FM 775",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wilson County Historical Commission Archive",
+      "city": "Texas",
+      "address": "1144 C St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Floyd County Lockney Branch Library",
+      "city": "Texas",
+      "address": "11 S. Wall St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Berry Branch Library",
+      "city": "Texas",
+      "address": "4300 E Berry St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Meadowbrook Branch Library",
+      "city": "Texas",
+      "address": "2800 Stark St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Northside Branch Library",
+      "city": "Texas",
+      "address": "601 Park St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ridglea Branch Library",
+      "city": "Texas",
+      "address": "3628 Bernie Anderson Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Riverside Branch Library",
+      "city": "Texas",
+      "address": "2913 Yucca Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fort Worth History Center",
+      "city": "Texas",
+      "address": "501 E Bolt St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ella Mae Shamblee Branch Library",
+      "city": "Texas",
+      "address": "1062 Evans Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Southwest Regional Branch Library",
+      "city": "Texas",
+      "address": "4001 Library Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wedgwood Branch Library",
+      "city": "Texas",
+      "address": "3816 Kimberly Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Diamond Hill/Jarvis Branch Library",
+      "city": "Texas",
+      "address": "1300 NE 35th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Regional Branch Library",
+      "city": "Texas",
+      "address": "6301 Bridge St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Summerglen Branch Library",
+      "city": "Texas",
+      "address": "4205 Basswood Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Northwest Branch Library",
+      "city": "Texas",
+      "address": "6228 Crystal Lake Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Reby Cary Youth Library",
+      "city": "Texas",
+      "address": "3851 E Lancaster Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Golden Triangle Branch Library",
+      "city": "Texas",
+      "address": "4264 Golden Triangle Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rise Branch Library",
+      "city": "Texas",
+      "address": "8201 Calmont Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "La Gran Biblioteca",
+      "city": "Texas",
+      "address": "4200 S Freeway Suite 1338",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Vivian J Lincoln Library",
+      "city": "Texas",
+      "address": "8829 McCart Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clifford Crossing Branch Library",
+      "city": "Texas",
+      "address": "9336 Clifford St Suite 120",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Downtown Express Library",
+      "city": "Texas",
+      "address": "200 Texas St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Walnut Creek Branch Library",
+      "city": "Texas",
+      "address": "3319 Edgewood Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Garland Branch Library",
+      "city": "Texas",
+      "address": "3845 N Garland Ave Ste 550",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "South Garland Branch Library",
+      "city": "Texas",
+      "address": "4845 Broadway Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Live Oak County Branch Library",
+      "city": "Texas",
+      "address": "402 Houston St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "WOW!mobile",
+      "city": "Texas",
+      "address": "402 W 8th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hood County Library Bookmobile",
+      "city": "Texas",
+      "address": "222 N Travis St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Betty Warmack Branch Library",
+      "city": "Texas",
+      "address": "760 Bardin Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tony Shotwell Life Center Branch Library",
+      "city": "Texas",
+      "address": "2750 Graham St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grand Prairie Mobile Library",
+      "city": "Texas",
+      "address": "901 Conover Dr.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grapevine Resources on Wheels (GROW) Mobile Library",
+      "city": "Texas",
+      "address": "1201 Municipal Way",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Waller County Library Brookshire-Pattison",
+      "city": "Texas",
+      "address": "3815 Sixth St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mt Enterprise Library",
+      "city": "Texas",
+      "address": "PO Box 367",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McMillan Memorial Library",
+      "city": "Texas",
+      "address": "PO Box 290",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tatum Public Library",
+      "city": "Texas",
+      "address": "PO Box 1087",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Rusk County Library",
+      "city": "Texas",
+      "address": "106 E Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Shepard-Acres Homes Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Henington-Alief Regional Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bracewell Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carnegie Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Collier Regional Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Family History Research Center at the Clayton Campus",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "TECHLink Dixon",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Flores Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Heights Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Hillendahl Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Johnson Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jungman Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McCrane-Kashmere Gardens Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kendall Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Looscan Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mancuso Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Melcher Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Moody Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Oak Forest Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Park Place Regional Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pleasantville Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Ring Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Scenic Woods Regional Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Smith Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stanaker Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tuttle Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Vinson Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Walter Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Young Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Freed-Montrose Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Robinson-Westchase Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stimley-Blue Ridge Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McGovern-Stella Link Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "HPL Express Southwest",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "African American History Research Center",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Houston History Research Center",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "HPL Mobile Express",
+      "city": "Texas",
+      "address": "500 McKinney St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Dr Shannon Walker Neighborhood Library",
+      "city": "Texas",
+      "address": "500 McKinney",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Crosby-Edith Fae Cook Cole Branch Library",
+      "city": "Texas",
+      "address": "135 Hare Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Northwest Branch Library",
+      "city": "Texas",
+      "address": "11355 Regency Green Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Galena Park Branch Library",
+      "city": "Texas",
+      "address": "1500 Keene St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Stratford Branch Library",
+      "city": "Texas",
+      "address": "509 Stratford St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Aldine Branch Library",
+      "city": "Texas",
+      "address": "11331 Airline Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Katherine Tyra/Bear Creek Branch Library",
+      "city": "Texas",
+      "address": "16719 Clay Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fairbanks Branch Library",
+      "city": "Texas",
+      "address": "7122 Gessner Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Clear Lake City-County Freeman Branch Library",
+      "city": "Texas",
+      "address": "16616 Diana Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "High Meadows Branch Library",
+      "city": "Texas",
+      "address": "4500 Aldine Mail Route",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Jacinto City Branch Library",
+      "city": "Texas",
+      "address": "921 Akron St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Spring Branch Library",
+      "city": "Texas",
+      "address": "930 Corbindale Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West University Branch Library",
+      "city": "Texas",
+      "address": "6108 Auden St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Channel Branch Library",
+      "city": "Texas",
+      "address": "15741 Wallisville Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Parker Williams Branch Library",
+      "city": "Texas",
+      "address": "10851 Scarsdale Blvd Ste 510",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Baldwin Boettcher Branch Library",
+      "city": "Texas",
+      "address": "22248 Aldine Westfield Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Octavia Fields Branch Library",
+      "city": "Texas",
+      "address": "1503 S Houston Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Katy Branch Library",
+      "city": "Texas",
+      "address": "5414 Franz Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Maud Smith Marks Branch Library",
+      "city": "Texas",
+      "address": "1815 Westgreen Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kingwood Branch Library",
+      "city": "Texas",
+      "address": "4400 Bens View Ln",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "La Porte Branch Library",
+      "city": "Texas",
+      "address": "600 S Broadway St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Evelyn Meador Branch Library",
+      "city": "Texas",
+      "address": "2400 North Meyer Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "South Houston Branch Library",
+      "city": "Texas",
+      "address": "607 Ave A",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Barbara Bush Branch Library",
+      "city": "Texas",
+      "address": "6817 Cypresswood Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lone Star College -Tomball Community Library",
+      "city": "Texas",
+      "address": "30555 Tomball Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Atascocita Branch Library",
+      "city": "Texas",
+      "address": "19520 Pinehurst Trail Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cy-Fair College",
+      "city": "Texas",
+      "address": "9191 Barker Cypress Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "HCPL Technology Center at Lincoln Park",
+      "city": "Texas",
+      "address": "979 Grenshaw St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "HCPL Technology Center at Finnegan Park",
+      "city": "Texas",
+      "address": "4900 Providence St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Curiosity Cruiser (1)",
+      "city": "Texas",
+      "address": "5749 S Loop East",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Curiosity Cruiser (2)",
+      "city": "Texas",
+      "address": "5749 S Loop East",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Curiosity Cruiser (3)",
+      "city": "Texas",
+      "address": "5749 S Loop East",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Curiosity Cruiser (4)",
+      "city": "Texas",
+      "address": "5749 S Loop East",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lone Star College Creekside Children's Library",
+      "city": "Texas",
+      "address": "8747 West New Harmony Trail",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West Irving Library",
+      "city": "Texas",
+      "address": "4444 W Rochelle Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Valley Ranch Library",
+      "city": "Texas",
+      "address": "401 Cimarron Trl",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "South Irving Library",
+      "city": "Texas",
+      "address": "601 Schulze Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Wink Branch Library",
+      "city": "Texas",
+      "address": "PO Box 608",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kerr Regional History Center",
+      "city": "Texas",
+      "address": "425 Water St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Copper Mountain Branch Library",
+      "city": "Texas",
+      "address": "205 E Church Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kyle Mobile Library",
+      "city": "Texas",
+      "address": "550 Scott St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Laredo Public Library Mobile Library",
+      "city": "Texas",
+      "address": "1120 E Calton Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bruni Plaza Branch Library",
+      "city": "Texas",
+      "address": "1120 San Bernardo Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lamar Bruni Vergara Inner City Library",
+      "city": "Texas",
+      "address": "202 W Plum St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Barbara Fasken Branch Library",
+      "city": "Texas",
+      "address": "15201 Cerralvo Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "MOS Branch Library",
+      "city": "Texas",
+      "address": "1920 Palo Blanco",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lakeshore Branch Library",
+      "city": "Texas",
+      "address": "7346 Ranch Road 261",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Kingsland Branch Library",
+      "city": "Texas",
+      "address": "125 W Polk St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Broughton Branch Library",
+      "city": "Texas",
+      "address": "801 S Martin Luther King Jr Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Godeke Branch Library",
+      "city": "Texas",
+      "address": "5034 Frankford Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Patterson Branch Library",
+      "city": "Texas",
+      "address": "1836 Pkwy Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Groves Branch Library",
+      "city": "Texas",
+      "address": "5520 19th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lark Branch Library",
+      "city": "Texas",
+      "address": "PO Box 220",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Palm View Branch Library",
+      "city": "Texas",
+      "address": "PO Box 220",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "John and Judy Gay Library",
+      "city": "Texas",
+      "address": "101 E Hunt St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mesquite Public Library-North Branch",
+      "city": "Texas",
+      "address": "2600 Oates Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Midland Centennial Branch Library",
+      "city": "Texas",
+      "address": "2503 W Loop 250 N",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Midland County Library Bookmobile",
+      "city": "Texas",
+      "address": "301 W Missouri Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mineola Memorial Library Bookmobile",
+      "city": "Texas",
+      "address": "301 N Pacific St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Barstow Library",
+      "city": "Texas",
+      "address": "PO Box 74",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Grandfalls Library",
+      "city": "Texas",
+      "address": "PO Box 186",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Westside Branch Library",
+      "city": "Texas",
+      "address": "2910 S IH 35",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "RIOmobile",
+      "city": "Texas",
+      "address": "700 E Common St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Deweyville Branch Library",
+      "city": "Texas",
+      "address": "42520 State HWY 875",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Words on Wheels! (WoW!)",
+      "city": "Texas",
+      "address": "321 W 5th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Blessing Library",
+      "city": "Texas",
+      "address": "PO Box 210",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Groom Branch Library",
+      "city": "Texas",
+      "address": "PO Box 308",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Skellytown Branch Library",
+      "city": "Texas",
+      "address": "PO Box 92",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "White Deer Branch Library",
+      "city": "Texas",
+      "address": "PO Box 85",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fairmont Branch Library",
+      "city": "Texas",
+      "address": "4330 Fairmont Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pharr Development and Research Center",
+      "city": "Texas",
+      "address": "850 W Dicker Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "LER Schimelpfenig Library",
+      "city": "Texas",
+      "address": "5024 Custer Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gladys Harrington Library",
+      "city": "Texas",
+      "address": "1501 E 18th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Maribelle M Davis Library",
+      "city": "Texas",
+      "address": "7501-B Independence Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Christopher A Parr Library",
+      "city": "Texas",
+      "address": "6200 Windhaven Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Point Comfort Branch Library",
+      "city": "Texas",
+      "address": "PO Box 382",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Port O`Connor Branch Library",
+      "city": "Texas",
+      "address": "PO Box 424",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Seadrift Branch Library",
+      "city": "Texas",
+      "address": "PO Box 567",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Midkiff Public Library",
+      "city": "Texas",
+      "address": "PO Box 160",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Missouri City Branch Library",
+      "city": "Texas",
+      "address": "1530 Texas Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Albert George Branch Library",
+      "city": "Texas",
+      "address": "9230 Gene St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "George Memorial Library",
+      "city": "Texas",
+      "address": "1001 Golfview Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fort Bend County Law Library",
+      "city": "Texas",
+      "address": "1422 Eugene Heimann Cir Rm 20714",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Fulshear Branch Library",
+      "city": "Texas",
+      "address": "6350 GM Library Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mamie George Branch Library",
+      "city": "Texas",
+      "address": "320 Dulles Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "First Colony Branch Library",
+      "city": "Texas",
+      "address": "2121 Austin Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cinco Ranch Branch Library",
+      "city": "Texas",
+      "address": "2620 Commercial Center Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sugar Land Branch Library",
+      "city": "Texas",
+      "address": "550 Eldridge Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sienna Branch Library",
+      "city": "Texas",
+      "address": "8411 Sienna Springs Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "University Branch Library",
+      "city": "Texas",
+      "address": "14010 University Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mission Bend Branch Library",
+      "city": "Texas",
+      "address": "8421 Addicks Clodine Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bishop Branch Library",
+      "city": "Texas",
+      "address": "115 S Ash Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Honorable Noah O Kennedy Jr Law Library",
+      "city": "Texas",
+      "address": "901 Leopard St Room 601",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Angelo West Branch Library",
+      "city": "Texas",
+      "address": "3013 Vista del Arroyo Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "North Angelo Branch Library",
+      "city": "Texas",
+      "address": "3001 N Chadbourne St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Bazan Branch Library",
+      "city": "Texas",
+      "address": "2200 W Commerce St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Brook Hollow Branch Library",
+      "city": "Texas",
+      "address": "530 Heimer Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Carver Branch Library",
+      "city": "Texas",
+      "address": "3350 E Commerce St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cody Branch Library",
+      "city": "Texas",
+      "address": "11441 Vance Jackson Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Collins Garden Branch Library",
+      "city": "Texas",
+      "address": "200 N Park Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Cortez Branch Library",
+      "city": "Texas",
+      "address": "2803 Hunter St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Johnston Branch Library",
+      "city": "Texas",
+      "address": "6307 Sun Valley Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Landa Branch Library",
+      "city": "Texas",
+      "address": "233 Bushnell Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Las Palmas Branch Library",
+      "city": "Texas",
+      "address": "515 Castroville Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "McCreless Branch Library",
+      "city": "Texas",
+      "address": "1023 Ada St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Memorial Branch Library",
+      "city": "Texas",
+      "address": "3222 Culebra Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Tobin Library",
+      "city": "Texas",
+      "address": "4134 Harry Wurzbach Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pan American Branch Library",
+      "city": "Texas",
+      "address": "1122 W Pyron Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "San Pedro Branch Library",
+      "city": "Texas",
+      "address": "1315 San Pedro Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Westfall Branch Library",
+      "city": "Texas",
+      "address": "6111 Rosedale Ct",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Forest Hills Branch Library",
+      "city": "Texas",
+      "address": "5245 Ingram Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Thousand Oaks Branch Library",
+      "city": "Texas",
+      "address": "4618 Thousand Oaks Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Great Northwest Branch Library",
+      "city": "Texas",
+      "address": "9050 Wellwood St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Guerra Branch Library",
+      "city": "Texas",
+      "address": "7978 W Military Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Semmes Branch Library",
+      "city": "Texas",
+      "address": "15060 Judson Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Maverick Branch Library",
+      "city": "Texas",
+      "address": "8700 Mystic Park",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Igo Branch Library",
+      "city": "Texas",
+      "address": "13330 Kyle Seale Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Pruitt Branch Library",
+      "city": "Texas",
+      "address": "5110 Walzem Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Mission Branch Library",
+      "city": "Texas",
+      "address": "3134 Roosevelt Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Parman Library",
+      "city": "Texas",
+      "address": "20735 Wilderness Oak",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Encino Branch Library",
+      "city": "Texas",
+      "address": "2515 E Evans Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Potranco Branch Library",
+      "city": "Texas",
+      "address": "8765 State Hwy 151",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Schaefer Branch Library",
+      "city": "Texas",
+      "address": "6322 US Hwy 87 E",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Gaines County Library-Seagraves",
+      "city": "Texas",
+      "address": "PO Box 366",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Temple Public Library Bookmobile",
+      "city": "Texas",
+      "address": "100 W Adams Ave",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Waco Library",
+      "city": "Texas",
+      "address": "901 Elm St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "South Waco Library",
+      "city": "Texas",
+      "address": "2737 S 18th St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West Waco Library & Genealogy Center",
+      "city": "Texas",
+      "address": "5301 Bosque Blvd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "West End Library",
+      "city": "Texas",
+      "address": "PO Box 179",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Knox Memorial Library",
+      "city": "Texas",
+      "address": "PO Box 519",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Sims Library Bookmobile",
+      "city": "Texas",
+      "address": "515 W Main St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "East Bernard Branch Library",
+      "city": "Texas",
+      "address": "746 Clubside Dr.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "El Campo Branch Library",
+      "city": "Texas",
+      "address": "200 W Church St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Louise Branch Library",
+      "city": "Texas",
+      "address": "PO Box 36",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Travis Community Library Bookmobile",
+      "city": "Texas",
+      "address": "1938 Lohmans Crossing Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lake Travis Community Library West",
+      "city": "Texas",
+      "address": "21209 State Hwy 71 W",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Lancaster Veterans Memorial Library Bookmobile",
+      "city": "Texas",
+      "address": "1600 Veterans Memorial Pkwy",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Laura Bush Community Library",
+      "city": "Texas",
+      "address": "9411 Bee Caves Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Celina Public Library Bookmobile.",
+      "city": "Texas",
+      "address": "142 N Ohio Dr",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Garfield Library",
+      "city": "Texas",
+      "address": "13512 FM 812",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Del Valle Mobile Library",
+      "city": "Texas",
+      "address": "13512 FM 812",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "CONNECTION at Stonebriar Centre",
+      "city": "Texas",
+      "address": "2615 Preston Rd Suite 100",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech Central Jury Room",
+      "city": "Texas",
+      "address": "300 Dolorosa St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech West Dr Ricardo Romo Branch",
+      "city": "Texas",
+      "address": "2003 S Zarzamora",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech South",
+      "city": "Texas",
+      "address": "3505 Pleasanton Rd",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech East",
+      "city": "Texas",
+      "address": "1203 N Walters St",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "BiblioTech EDU",
+      "city": "Texas",
+      "address": "626 N Flores St",
+      "lat": null,
+      "lng": null
+    }
+  ]
+}
