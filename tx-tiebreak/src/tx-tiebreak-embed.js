@@ -141,9 +141,13 @@ function applyQueryParameters() {
  */
 async function loadStaticData() {
   try {
+    const schoolsUrl = `${CONFIG.baseDataUrl}schools_isd_tx.json`;
+    const librariesUrl = `${CONFIG.baseDataUrl}libraries_tx.json`;
+    console.log('Loading data from:', schoolsUrl);
+
     const [schoolsResp, librariesResp] = await Promise.all([
-      fetch(`${CONFIG.baseDataUrl}schools_isd_tx.json`),
-      fetch(`${CONFIG.baseDataUrl}libraries_tx.json`)
+      fetch(schoolsUrl),
+      fetch(librariesUrl)
     ]);
 
     if (schoolsResp.ok) {
