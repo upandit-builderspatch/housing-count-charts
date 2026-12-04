@@ -18,10 +18,16 @@ import { tdhcaDistanceFeet, computeTiebreaker, isTied, formatDistance } from './
 const CONFIG = {
   apiKey: window.TX_TIEBREAK_API_KEY || '', // Set by Webflow embed or env
   defaultZoom: 15,
-  // Use relative paths for local testing, absolute for production
-  baseDataUrl: window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
-    ? './public/'
-    : '/housing-count-charts/', // GitHub Pages path for public/
+  // Determine data URL based on environment
+  baseDataUrl: (() => {
+    const host = window.location.hostname;
+    // Local testing
+    if (host === 'localhost' || host === '127.0.0.1') {
+      return './public/';
+    }
+    // GitHub Pages (upandit-builderspatch.github.io) and Webflow (builderspatch.com via CNAME)
+    return 'https://upandit-builderspatch.github.io/housing-count-charts/public/';
+  })(),
   colors: {
     park: '#2ecc71',
     school: '#3498db',
