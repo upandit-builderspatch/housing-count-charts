@@ -29,7 +29,7 @@ const CONFIG = {
     }
     // All production (GitHub Pages or Webflow via CNAME) use GitHub Pages URL
     console.log('Config: using GitHub Pages URL');
-    return 'https://upandit-builderspatch.github.io/housing-count-charts/public/';
+    return 'https://upandit-builderspatch.github.io/housing-count-charts/tx-tiebreak/public/';
   })(),
   colors: {
     park: '#2ecc71',
