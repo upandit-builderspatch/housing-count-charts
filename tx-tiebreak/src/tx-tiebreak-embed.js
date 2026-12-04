@@ -21,11 +21,14 @@ const CONFIG = {
   // Determine data URL based on environment
   baseDataUrl: (() => {
     const host = window.location.hostname;
-    // Local testing
+    console.log('Config: detected hostname =', host);
+    // Local testing only
     if (host === 'localhost' || host === '127.0.0.1') {
+      console.log('Config: using local path ./public/');
       return './public/';
     }
-    // GitHub Pages (upandit-builderspatch.github.io) and Webflow (builderspatch.com via CNAME)
+    // All production (GitHub Pages or Webflow via CNAME) use GitHub Pages URL
+    console.log('Config: using GitHub Pages URL');
     return 'https://upandit-builderspatch.github.io/housing-count-charts/public/';
   })(),
   colors: {
